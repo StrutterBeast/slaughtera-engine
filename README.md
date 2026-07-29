@@ -1,32 +1,33 @@
-## From Point-and-Click to AAA Standard: How Game Engines Evolved
-A long time ago, many games were built using point-and-click adventure engines — systems designed for interactive storytelling, puzzle-solving, and limited 2D/3D worlds. These engines often had rigid workflows, fixed asset formats, and were optimized for specific genres like graphic adventures. They were powerful for their time but lacked the flexibility, scalability, and cross-platform reach needed for modern AAA titles.
+# From Legacy to AAA: Reviving a Friend's Engine
 
-The Shift to AAA-Grade Engines
-Today, AAA game engines like Unreal Engine, Unity, and custom engines such as Frostbite or Decima are the industry standard. These platforms are built to handle:
+A long time ago, my late friend built a game engine from scratch. It was a point-and-click adventure system designed for interactive storytelling and 2D/3D puzzle worlds. While powerful for its time, it had rigid workflows, fixed asset formats, and lacked the scalability needed for today's gaming landscape.
 
-Massive, complex worlds with thousands of NPCs, dynamic environments, and high-fidelity graphics 
+Following their passing, I have made it my mission to honor their work by breaking down their code **line by line**. This project is a deep-dive analysis into how their engine functioned, with the ultimate goal of converting its core logic into a modern, AAA-grade architecture.
 
-Cross-platform deployment across PC, consoles, and cloud services 
+## The Journey: Deconstructing the Past
 
+To bridge the gap between their original vision and modern standards, I am systematically analyzing:
 
-Advanced toolsets for large teams — from visual scripting (e.g., Unreal’s Blueprints) to C++-based performance-critical systems 
+- **The Original Architecture**: Understanding the rigid workflows and fixed asset pipelines they implemented.
+- **Core Mechanics**: Isolating the logic for interactive storytelling and puzzle-solving to preserve the unique feel of the original.
+- **Performance Bottlenecks**: Identifying where the old engine struggled with complexity and frame rates.
 
-Real-time rendering features like Nanite (Unreal) for virtualized geometry and Lumen for real-time global illumination 
+## The Goal: Modernization and Migration
 
-Why the Change?
-The evolution from point-and-click to AAA engines reflects:
+The aim is not just to preserve the code, but to evolve it. We are transitioning from a niche adventure engine to a platform capable of handling:
 
-Increased complexity — AAA games demand richer visuals, larger worlds, and more interactive systems.
+- **Massive, Complex Worlds**: Scaling from limited 2D/3D worlds to environments with thousands of NPCs and dynamic systems.
+- **Cross-Platform Deployment**: Moving from a single platform to PC, consoles, and cloud services.
+- **Advanced Toolsets**: Integrating modern visual scripting and C++ performance layers similar to Unreal Engine or Unity.
+- **Real-Time Rendering**: Implementing features like virtualized geometry and real-time global illumination to match current industry standards.
 
-Better performance — Modern engines optimize for high frame rates and low latency, essential for immersive gameplay 
+## Why This Matters
 
-Scalability — AAA projects involve hundreds or thousands of developers, so engines must support large-scale collaboration and modular workflows.
+This transition reflects the evolution of game development itself:
 
-Cross-genre flexibility — Engines like Unity and Unreal can handle everything from 2D mobile games to cinematic 3D blockbusters 
+- **Increased Complexity**: Modern games demand richer visuals and deeper interactivity.
+- **Better Performance**: Achieving high frame rates and low latency for immersive gameplay.
+- **Scalability**: Enabling large-scale collaboration and modular workflows.
+- **Creative Freedom**: Allowing the original vision to expand into new genres and cinematic experiences.
 
-Examples of the New Standard
-Unreal Engine — Used by Epic, CD Projekt Red, and many others for titles like Fortnite, Senua’s Saga, and The Last of Us Part II 
-
-Unity — While more common in indie and mobile, some AAA studios use it for scalable, cross-platform projects 
-
-Custom engines — Rockstar’s RAGE engine and Kojima’s Decima engine are tailored for specific creative visions and performance needs 
+By dissecting this legacy code, we ensure that my friend's creative spirit lives on in a form that can reach a global audience today.
